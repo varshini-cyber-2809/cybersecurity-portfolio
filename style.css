@@ -475,3 +475,16 @@ footer {
         scroll-behavior: auto !important;
     }
 }
+
+/* CONTACT EMAIL HOVER */
+
+.section-card a[href^="mailto:"] {
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.section-card a[href^="mailto:"]:hover {
+    opacity: 0.8;
+    letter-spacing: 0.5px;
+    text-shadow: 0 0 10px rgba(197, 166, 106, 0.35);
+}

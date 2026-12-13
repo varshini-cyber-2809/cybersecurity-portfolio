@@ -1,0 +1,431 @@
+
+/* =================================
+   VARSHINI - CYBERSECURITY PORTFOLIO
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg: #080e19;
+    --bg-light: #101b2c;
+    --card: #111e30;
+    --primary: #00e5c0;
+    --secondary: #00aaff;
+    --text: #f1f5f9;
+    --muted: #a1afc2;
+    --border: rgba(0, 229, 192, 0.18);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+/* NAVIGATION */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(8, 14, 25, 0.95);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--text);
+    text-decoration: none;
+}
+
+.logo span,
+h1 span,
+h2 span {
+    color: var(--primary);
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--muted);
+    font-size: 13px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 90vh;
+    max-width: 1200px;
+    margin: auto;
+    padding: 100px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-content {
+    max-width: 650px;
+    animation: fadeUp 1s ease;
+}
+
+.intro,
+.section-tag {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: clamp(55px, 8vw, 90px);
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero h2 {
+    font-size: clamp(22px, 4vw, 35px);
+    color: var(--secondary);
+    margin-bottom: 15px;
+}
+
+.hero-content > p {
+    color: var(--muted);
+}
+
+.hero-description {
+    max-width: 550px;
+    margin-top: 20px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    background: var(--primary);
+    color: #07131b;
+    border-radius: 6px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s;
+    border: 1px solid var(--primary);
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 25px rgba(0, 229, 192, 0.35);
+}
+
+.btn.secondary {
+    background: transparent;
+    color: var(--primary);
+}
+
+.hero-visual {
+    width: 300px;
+    height: 300px;
+    flex-shrink: 0;
+    border: 1px solid var(--primary);
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 50px rgba(0, 229, 192, 0.15);
+    animation: float 4s ease-in-out infinite;
+}
+
+.security-icon {
+    font-size: 100px;
+    color: var(--primary);
+}
+
+.hero-visual p {
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.hero-visual span {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+/* COMMON SECTIONS */
+
+.section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 90px 30px;
+    scroll-margin-top: 80px;
+}
+
+.section h2 {
+    font-size: 38px;
+    margin: 10px 0 35px;
+}
+
+.section-card {
+    background: var(--card);
+    padding: 30px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.section-card:hover,
+.project-card:hover,
+.skill-card:hover {
+    border-color: var(--primary);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 35px rgba(0, 229, 192, 0.08);
+}
+
+.section-card p {
+    color: var(--muted);
+    margin-bottom: 12px;
+}
+
+.section-card h3 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+/* STATUS */
+
+.status {
+    display: inline-block;
+    padding: 5px 12px;
+    margin: 10px 0;
+    font-size: 12px;
+    color: var(--primary);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+}
+
+/* SKILLS */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.skill-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 22px 12px;
+    text-align: center;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    color: var(--primary);
+}
+
+/* PROJECTS */
+
+.project-card {
+    background: linear-gradient(135deg, #111e30, #0c1726);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 35px;
+    transition: 0.3s;
+}
+
+.project-number {
+    color: var(--primary);
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.project-card h3 {
+    font-size: 27px;
+    color: var(--text);
+    margin-bottom: 15px;
+}
+
+.project-card h4 {
+    color: var(--primary);
+    margin: 22px 0 10px;
+}
+
+.project-card p,
+.project-card li {
+    color: var(--muted);
+}
+
+.project-card ul {
+    padding-left: 22px;
+}
+
+/* LEARNING */
+
+.learning-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.learning-grid .section-card {
+    margin: 0;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #050a12;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 70px;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .learning-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .navbar {
+        padding: 15px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .section {
+        padding: 65px 20px;
+    }
+
+    .section h2 {
+        font-size: 30px;
+    }
+
+    .hero {
+        padding: 65px 20px;
+    }
+
+    .hero-visual {
+        width: 230px;
+        height: 230px;
+    }
+
+    .security-icon {
+        font-size: 75px;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .skill-card {
+        font-size: 12px;
+    }
+
+    .project-card,
+    .section-card {
+        padding: 22px;
+    }
+}

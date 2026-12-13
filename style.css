@@ -5,17 +5,19 @@
 
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap');
 
+
 :root {
-    --bg: #171A13;
-    --bg-light: #20251A;
-    --card: #252B20;
-    --olive: #343D27;
-    --primary: #C5A66A;
-    --secondary: #A9B18A;
-    --text: #F1EBDD;
-    --muted: #B8B5A7;
-    --border: rgba(197, 166, 106, 0.25);
+    --bg: #17251D;
+    --bg-light: #1E3025;
+    --card: #263B2E;
+    --olive: #344B3A;
+    --primary: #A8BEA2;
+    --secondary: #82977E;
+    --text: #F3F2E9;
+    --muted: #C0C9BC;
+    --border: rgba(168, 190, 162, 0.22);
 }
+
 
 * {
     margin: 0;

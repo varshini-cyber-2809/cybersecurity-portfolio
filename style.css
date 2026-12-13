@@ -1,19 +1,20 @@
 
-/* =================================
-   VARSHINI - CYBERSECURITY PORTFOLIO
-================================= */
+/* ==========================================
+   VARSHINI - OLIVE LUXE CYBERSECURITY PORTFOLIO
+========================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap');
 
 :root {
-    --bg: #080e19;
-    --bg-light: #101b2c;
-    --card: #111e30;
-    --primary: #00e5c0;
-    --secondary: #00aaff;
-    --text: #f1f5f9;
-    --muted: #a1afc2;
-    --border: rgba(0, 229, 192, 0.18);
+    --bg: #171A13;
+    --bg-light: #20251A;
+    --card: #252B20;
+    --olive: #343D27;
+    --primary: #C5A66A;
+    --secondary: #A9B18A;
+    --text: #F1EBDD;
+    --muted: #B8B5A7;
+    --border: rgba(197, 166, 106, 0.25);
 }
 
 * {
@@ -26,7 +27,7 @@
 body {
     background: var(--bg);
     color: var(--text);
-    font-family: 'Inter', sans-serif;
+    font-family: 'DM Sans', sans-serif;
     line-height: 1.7;
     overflow-x: hidden;
 }
@@ -37,7 +38,7 @@ header {
     position: sticky;
     top: 0;
     z-index: 1000;
-    background: rgba(8, 14, 25, 0.95);
+    background: rgba(23, 26, 19, 0.96);
     backdrop-filter: blur(15px);
     border-bottom: 1px solid var(--border);
 }
@@ -57,6 +58,7 @@ header {
     font-weight: 800;
     color: var(--text);
     text-decoration: none;
+    font-family: 'Playfair Display', serif;
 }
 
 .logo span,
@@ -79,11 +81,12 @@ h2 span {
     transition: 0.3s;
 }
 
-.nav-links a:hover {
+.nav-links a:hover,
+.nav-links a.active {
     color: var(--primary);
 }
 
-/* HERO SECTION */
+/* HERO */
 
 .hero {
     min-height: 90vh;
@@ -94,6 +97,8 @@ h2 span {
     align-items: center;
     justify-content: space-between;
     gap: 50px;
+    background:
+        radial-gradient(ellipse at 80% 50%, rgba(169,177,138,0.08), transparent 55%);
 }
 
 .hero-content {
@@ -110,6 +115,7 @@ h2 span {
 }
 
 .hero h1 {
+    font-family: 'Playfair Display', serif;
     font-size: clamp(55px, 8vw, 90px);
     line-height: 1.2;
     margin: 15px 0;
@@ -141,8 +147,8 @@ h2 span {
     display: inline-block;
     padding: 13px 25px;
     background: var(--primary);
-    color: #07131b;
-    border-radius: 6px;
+    color: #171A13;
+    border-radius: 5px;
     font-weight: 700;
     text-decoration: none;
     transition: 0.3s;
@@ -151,7 +157,8 @@ h2 span {
 
 .btn:hover {
     transform: translateY(-4px);
-    box-shadow: 0 0 25px rgba(0, 229, 192, 0.35);
+    background: #D7BD8B;
+    box-shadow: 0 8px 25px rgba(197,166,106,0.2);
 }
 
 .btn.secondary {
@@ -159,36 +166,29 @@ h2 span {
     color: var(--primary);
 }
 
+/* PROFILE PHOTO */
+
 .hero-visual {
     width: 300px;
     height: 300px;
     flex-shrink: 0;
-    border: 1px solid var(--primary);
+    border: 3px solid var(--primary);
     border-radius: 50%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    box-shadow: 0 0 50px rgba(0, 229, 192, 0.15);
+    overflow: hidden;
+    box-shadow: 0 0 35px rgba(197,166,106,0.18);
     animation: float 4s ease-in-out infinite;
 }
 
-.security-icon {
-    font-size: 100px;
-    color: var(--primary);
+.profile-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 25%;
+    border-radius: 50%;
+    display: block;
 }
 
-.hero-visual p {
-    font-weight: 800;
-    letter-spacing: 3px;
-}
-
-.hero-visual span {
-    font-size: 12px;
-    color: var(--muted);
-}
-
-/* COMMON SECTIONS */
+/* SECTIONS */
 
 .section {
     max-width: 1200px;
@@ -198,6 +198,7 @@ h2 span {
 }
 
 .section h2 {
+    font-family: 'Playfair Display', serif;
     font-size: 38px;
     margin: 10px 0 35px;
 }
@@ -206,7 +207,7 @@ h2 span {
     background: var(--card);
     padding: 30px;
     border: 1px solid var(--border);
-    border-radius: 12px;
+    border-radius: 10px;
     margin-bottom: 20px;
     transition: 0.3s;
 }
@@ -216,7 +217,7 @@ h2 span {
 .skill-card:hover {
     border-color: var(--primary);
     transform: translateY(-5px);
-    box-shadow: 0 10px 35px rgba(0, 229, 192, 0.08);
+    box-shadow: 0 10px 30px rgba(197,166,106,0.08);
 }
 
 .section-card p {
@@ -262,12 +263,13 @@ h2 span {
 
 .skill-card:hover {
     color: var(--primary);
+    background: var(--olive);
 }
 
 /* PROJECTS */
 
 .project-card {
-    background: linear-gradient(135deg, #111e30, #0c1726);
+    background: linear-gradient(135deg, #252B20, #1C2118);
     border: 1px solid var(--border);
     border-radius: 12px;
     padding: 35px;
@@ -313,12 +315,26 @@ h2 span {
     margin: 0;
 }
 
+/* LINKS */
+
+.section-card a:not(.btn) {
+    color: var(--primary);
+    text-decoration: none;
+    border-bottom: 1px solid var(--border);
+    transition: 0.3s;
+}
+
+.section-card a:not(.btn):hover {
+    color: var(--text);
+    border-color: var(--primary);
+}
+
 /* FOOTER */
 
 footer {
     text-align: center;
     padding: 30px;
-    background: #050a12;
+    background: #11140E;
     border-top: 1px solid var(--border);
     color: var(--muted);
     font-size: 13px;
@@ -411,10 +427,6 @@ footer {
         height: 230px;
     }
 
-    .security-icon {
-        font-size: 75px;
-    }
-
     .skills-grid {
         grid-template-columns: 1fr 1fr;
         gap: 10px;
@@ -427,34 +439,5 @@ footer {
     .project-card,
     .section-card {
         padding: 22px;
-    }
-}
-
-/* PROFILE PHOTO */
-
-.hero-visual {
-    width: 300px;
-    height: 300px;
-    flex-shrink: 0;
-    border: 3px solid var(--primary);
-    border-radius: 50%;
-    overflow: hidden;
-    box-shadow: 0 0 35px rgba(0, 229, 192, 0.3);
-    animation: float 4s ease-in-out infinite;
-}
-
-.profile-photo {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center 25%;
-    border-radius: 50%;
-    display: block;
-}
-
-@media (max-width: 500px) {
-    .hero-visual {
-        width: 230px;
-        height: 230px;
     }
 }

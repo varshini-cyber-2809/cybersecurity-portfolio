@@ -7,15 +7,15 @@
 
 
 :root {
-    --bg: #17251D;
-    --bg-light: #1E3025;
-    --card: #263B2E;
-    --olive: #344B3A;
-    --primary: #A8BEA2;
-    --secondary: #82977E;
-    --text: #F3F2E9;
-    --muted: #C0C9BC;
-    --border: rgba(168, 190, 162, 0.22);
+    --bg: #171B24;
+    --bg-light: #202735;
+    --card: #252F3D;
+    --olive: #303D4F;
+    --primary: #8296B0;
+    --secondary: #B9CBE0;
+    --text: #F0F3F7;
+    --muted: #B5BECA;
+    --border: rgba(130, 150, 176, 0.25);
 }
 
 
